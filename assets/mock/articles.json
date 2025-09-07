@@ -1,0 +1,64 @@
+{
+    "articles": [
+        {
+            "id": "1",
+            "title": "Flutter 3.24 Released",
+            "subtitle": "Performance boosts and new widgets",
+            "content": "Flutter 3.24 introduces several performance improvements and new Material components...",
+            "category": "Technology",
+            "author": "Dev Team",
+            "imageUrl": "",
+            "publishedAt": "2025-08-01T09:00:00Z"
+        },
+        {
+            "id": "2",
+            "title": "Local Team Wins Championship",
+            "subtitle": "A stunning victory in the finals",
+            "content": "In a thrilling match, the local team secured the championship title with a last-minute score...",
+            "category": "Sports",
+            "author": "Sports Desk",
+            "imageUrl": "",
+            "publishedAt": "2025-07-20T12:30:00Z"
+        },
+        {
+            "id": "3",
+            "title": "Healthy Routines for Busy Students",
+            "subtitle": "Simple habits to boost focus",
+            "content": "Balancing study and health can be tough. Here are practical tips to maintain energy and focus...",
+            "category": "Lifestyle",
+            "author": "Wellness Co.",
+            "imageUrl": "",
+            "publishedAt": "2025-06-15T08:10:00Z"
+        },
+        {
+            "id": "4",
+            "title": "Top 5 VS Code Extensions",
+            "subtitle": "Tools to accelerate your coding",
+            "content": "From formatters to linters, these extensions can streamline your workflow and catch issues early...",
+            "category": "Technology",
+            "author": "Toolsmith",
+            "imageUrl": "",
+            "publishedAt": "2025-05-02T10:00:00Z"
+        },
+        {
+            "id": "5",
+            "title": "Budget-Friendly Travel Spots",
+            "subtitle": "Explore more for less",
+            "content": "With careful planning, you can visit breathtaking places without breaking the bank...",
+            "category": "Travel",
+            "author": "Wanderer",
+            "imageUrl": "",
+            "publishedAt": "2025-04-10T14:00:00Z"
+        },
+        {
+            "id": "6",
+            "title": "Quick Meal Prep for Exams",
+            "subtitle": "Fuel your brain efficiently",
+            "content": "Meal prep doesn’t have to be complicated. Here are quick, nutritious ideas for exam week...",
+            "category": "Lifestyle",
+            "author": "Campus Kitchen",
+            "imageUrl": "",
+            "publishedAt": "2025-03-22T07:45:00Z"
+        }
+    ]
+}
